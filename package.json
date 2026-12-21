@@ -1,0 +1,15 @@
+{
+  "name": "b2b-lead-ai-readiness-auditor",
+  "version": "1.0.0",
+  "description": "Fast HTTP B2B contact, tech-stack & AI-readiness (llms.txt / robots.txt) auditor with Pay-Per-Event billing.",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.0",
+    "cheerio": "^1.0.0",
+    "got-scraping": "^4.1.0"
+  }
+}
