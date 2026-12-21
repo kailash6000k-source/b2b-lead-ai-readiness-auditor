@@ -19,6 +19,7 @@
     "concurrency": {
       "title": "Max Concurrency",
       "type": "integer",
+      "description": "Maximum number of domains to audit concurrently (1 to 20).",
       "default": 5,
       "minimum": 1,
       "maximum": 20
