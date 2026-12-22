@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Lead & AI-Readiness Auditor Output",
+  "description": "Audited domain results stored in the default dataset.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audited domains",
+      "description": "Dataset items for each audited domain.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
