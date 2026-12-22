@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "title": "B2B Lead & AI-Readiness Auditor Output",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Audited domains",
+      "description": "Dataset containing domain audit results, contacts, tech stack, and AI-readiness checks.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
