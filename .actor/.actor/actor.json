@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-lead-ai-readiness-auditor",
+  "title": "B2B Lead, Tech-Stack & AI-Readiness Auditor",
+  "description": "Fast, lightweight HTTP auditor that enriches company domains with emails, tech stack, and AI-readiness signals.",
+  "version": "0.0",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile"
+}
